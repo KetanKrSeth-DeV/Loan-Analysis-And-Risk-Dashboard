@@ -1,0 +1,18 @@
+source_file,issue,affected_records_or_cells,action
+borrowers.csv,duplicate borrower_id,12,Keep the first row for each borrower_id.
+loans.csv,duplicate loan_id,12,Keep the first row for each loan_id.
+loans.csv,unmatched borrower_id,0,Remove loans without a matching borrower.
+borrowers.csv,missing or invalid age,8,Coerce invalid values to missing and impute the valid-column median.
+borrowers.csv,missing or invalid annual_income,24,Coerce invalid values to missing and impute the valid-column median.
+borrowers.csv,missing or invalid employment_length_years,10,Coerce invalid values to missing and impute the valid-column median.
+borrowers.csv,missing or invalid credit_score,10,Coerce invalid values to missing and impute the valid-column median.
+borrowers.csv,missing or invalid debt_to_income_ratio,10,Coerce invalid values to missing and impute the valid-column median.
+borrowers.csv,inconsistent home_ownership text,1200,Trim whitespace and standardize category capitalization.
+borrowers.csv,inconsistent region text,36,"Trim whitespace, standardize capitalization, map unknown values to Other."
+loans.csv,missing or invalid loan_amount,18,Coerce invalid values to missing and impute the valid-column median.
+loans.csv,missing or invalid interest_rate,12,Coerce invalid values to missing and impute the valid-column median.
+loans.csv,invalid term_months,12,Replace with the most frequent valid loan term.
+loans.csv,invalid application_date,0,Replace with the median valid application date.
+loans.csv,inconsistent purpose text,48,Trim whitespace and standardize category capitalization.
+loans.csv,inconsistent loan_status text,18,Trim whitespace and standardize category capitalization.
+loans.csv,default_flag consistency,1200,Recompute the flag from the standardized loan status.

@@ -1,0 +1,37 @@
+{
+  "dataset": "synthetic loan default practice data",
+  "source_files": {
+    "borrowers.csv": {
+      "rows_before": 1212,
+      "duplicate_rows_removed": 12,
+      "rows_after": 1200
+    },
+    "loans.csv": {
+      "rows_before": 1212,
+      "duplicate_rows_removed": 12,
+      "unmatched_rows_removed": 0,
+      "rows_after": 1200
+    }
+  },
+  "repairs": {
+    "borrower_numeric_cells_imputed_or_invalid_replaced": {
+      "age": 8,
+      "annual_income": 24,
+      "employment_length_years": 10,
+      "credit_score": 10,
+      "debt_to_income_ratio": 10
+    },
+    "loan_amount_cells_imputed_or_invalid_replaced": 18,
+    "interest_rate_cells_imputed_or_invalid_replaced": 12,
+    "invalid_terms_replaced_with_mode": 12,
+    "invalid_application_dates_replaced_with_median_date": 0,
+    "loan_default_flag_recomputed_from_status": true,
+    "text_categories_trimmed_and_standardized": true
+  },
+  "outputs": [
+    "borrowers_clean.csv",
+    "loans_clean.csv",
+    "loan_analysis.csv"
+  ],
+  "default_rate_denominator": "Fully Paid + Charged Off loans; Current loans are excluded."
+}
