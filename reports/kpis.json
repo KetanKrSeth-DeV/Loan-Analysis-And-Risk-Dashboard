@@ -1,0 +1,12 @@
+{
+  "dataset": "synthetic",
+  "total_loans": 1200,
+  "resolved_loans": 964,
+  "current_loans": 236,
+  "defaults": 98,
+  "default_rate_pct": 10.17,
+  "total_loan_amount": 20791165.43,
+  "average_loan_amount": 17325.97,
+  "average_credit_score": 680.7,
+  "default_rate_denominator": "Fully Paid + Charged Off; Current loans excluded"
+}
