@@ -1,0 +1,4 @@
+test,status,details
+__main__.PipelineTests.test_cleaning_removes_duplicates_and_repairs_values,PASS,
+__main__.PipelineTests.test_fixed_seed_generation_is_repeatable,PASS,
+__main__.PipelineTests.test_sql_and_python_kpis_agree,PASS,
