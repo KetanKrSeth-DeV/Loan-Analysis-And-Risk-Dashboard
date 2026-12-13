@@ -1,0 +1,4 @@
+credit_score_band,resolved_loans,defaults,default_rate_pct
+650-719,404,20,4.95
+720+,255,11,4.31
+Below 650,305,67,21.97
